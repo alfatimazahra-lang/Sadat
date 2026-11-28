@@ -1,0 +1,39 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const branches = [
+  { id: 1, code: 'NSB-001', name: 'Aulaad-e-Syed Naseeruddin Mir Munshi', ancestor: 'Makhdoom Pir Syed Ahmad (Dada Miran Ji)', count: 2214, verified: 54 },
+  { id: 2, code: 'NSB-002', name: 'Aulaad-e-Syed Ghulam Muhammad Shah', ancestor: 'Syed Ghulam Muhammad Shah', count: 133, verified: 62 },
+  { id: 3, code: 'NSB-003', name: 'Aulaad-e-Diwan Syed Qutubuddin', ancestor: 'Diwan Syed Qutubuddin', count: 930, verified: 48 },
+  { id: 4, code: 'NSB-004', name: 'Aulaad-e-Diwan Syed Sabir Ali', ancestor: 'Diwan Syed Sabir Ali', count: 389, verified: 51 },
+  { id: 5, code: 'NSB-007', name: 'Aulaad-e-Janab Jafar Saani', ancestor: 'Janab Jafar Saani', count: 64, verified: 40 },
+  { id: 6, code: 'NSB-008', name: 'Aulaad-e-Syed Qutbuddin (Tirmizi Parvi)', ancestor: 'Syed Qutbuddin', count: 26, verified: 38 },
+  { id: 7, code: 'NSB-013', name: 'Shajra Nasab Sadat Makki', ancestor: 'Imamzada Syed Abdullah al-Bahar', count: 229, verified: 55 },
+  { id: 8, code: 'NSB-014', name: 'Aulaad-e-Syed Taha', ancestor: 'Makhdoom Pir Syed Ahmad', count: 94, verified: 42 },
+  { id: 9, code: 'NSB-015', name: 'Aulaad-e-Hazrat Zayd al-Shahid', ancestor: 'Hazrat Zayd al-Shahid', count: 1011, verified: 60 },
+  { id: 10, code: 'NSB-016', name: 'Shajra Nasab Sadat Ludhiana', ancestor: 'Syed Abu al-Firas', count: 105, verified: 45 },
+  { id: 11, code: 'EXT-005', name: 'Khamenei Family (External)', ancestor: 'Ali al-Asghar ibn Imam Zayn al-Abidin', count: 37, verified: 70 },
+  { id: 12, code: 'EXT-006', name: 'Sistani Family (External)', ancestor: 'Imam Jafar al-Sadiq', count: 27, verified: 68 },
+];
+---
+<Layout title="All Branches">
+  <header class="mb-8">
+    <h1 class="text-3xl font-bold text-primary-900 mb-2">All Branches</h1>
+    <p class="text-primary-500">12 Branches • 5,673 Persons</p>
+  </header>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    {branches.map(b => (
+      <a href={`/branches/${b.id}`} class="card p-6 hover:bg-primary-50">
+        <div class="flex items-start justify-between mb-3">
+          <span class="text-xs font-mono bg-primary-100 text-primary-700 px-2 py-1 rounded">{b.code}</span>
+          <span class="text-sm text-primary-500">{b.verified}% verified</span>
+        </div>
+        <h3 class="font-semibold text-primary-900 mb-1">{b.name}</h3>
+        <p class="text-sm text-primary-500 mb-3">{b.ancestor}</p>
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-primary-500">{b.count.toLocaleString()} persons</span>
+          <span class="text-primary-400">→</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</Layout>

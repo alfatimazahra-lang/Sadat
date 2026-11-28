@@ -1,0 +1,41 @@
+---
+interface Props { title: string; }
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | SADAT LINEAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono&family=Amiri+Quran&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet" />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-primary-100">
+      <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 text-primary-900 font-bold text-xl">
+          <span class="text-2xl">🌳</span> SADAT LINEAGE
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-primary-700">
+          <a href="/branches" class="hover:text-primary-900">Archive</a>
+          <a href="/quran" class="hover:text-primary-900">Quran</a>
+          <a href="/toolkit" class="hover:text-primary-900">Toolkit</a>
+          <a href="/certificate/generate" class="hover:text-primary-900">Certificate</a>
+          <a href="/matrimony" class="hover:text-primary-900">Matrimony</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="/login" class="btn-ghost text-sm">Sign In</a>
+          <a href="/register" class="btn-primary text-sm">Register</a>
+        </div>
+      </div>
+    </header>
+    <main class="flex-1 max-w-7xl mx-auto w-full px-4 py-8">
+      <slot />
+    </main>
+    <footer class="border-t border-primary-100 py-8 text-center text-sm text-primary-500">
+      © 2025 SADAT LINEAGE — Shia Sayyid Family Tree, Quran, Toolkit & Matrimony
+    </footer>
+  </body>
+</html>

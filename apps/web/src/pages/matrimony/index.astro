@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Matrimony">
+  <header class="mb-8"><h1 class="text-3xl font-bold text-primary-900">Sadat Matrimony</h1><p class="text-primary-500">Verified Sayyid Alliance with Wali Approval</p></header>
+  <div class="grid lg:grid-cols-4 gap-8">
+    <aside class="lg:col-span-1 card p-4">
+      <h3 class="font-semibold text-primary-900 mb-4">Filters</h3>
+      <div class="space-y-4">
+        <div><label class="block text-sm text-primary-500 mb-1">Gender</label><div class="flex gap-4"><label class="flex items-center gap-2"><input type="checkbox" checked class="rounded" /> Male</label><label class="flex items-center gap-2"><input type="checkbox" checked class="rounded" /> Female</label></div></div>
+        <div><label class="block text-sm text-primary-500 mb-1">Age Range</label><input type="range" min="18" max="60" value="18" class="w-full" /></div>
+        <div><label class="block text-sm text-primary-500 mb-1">Branch</label><select class="input"><option>All Branches</option><option>Branch 1</option><option>Branch 12</option></select></div>
+        <div><label class="block text-sm text-primary-500 mb-1">City</label><input type="text" placeholder="City" class="input" /></div>
+      </div>
+    </aside>
+    <div class="lg:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-6">
+      {['Profile 1', 'Profile 2', 'Profile 3', 'Profile 4'].map((p, i) => (
+        <article class="card p-4" key={i}>
+          <div class="w-full h-40 bg-primary-100 rounded-lg mb-3 flex items-center justify-center text-primary-400">Photo (Blurred)</div>
+          <h3 class="font-semibold text-primary-900">Syed Profile {i+1}</h3>
+          <p class="text-sm text-primary-500 mb-2">Sadat Gen 35 • Branch 1 • Age 28</p>
+          <div class="flex gap-2 mt-3">
+            <button class="btn-primary flex-1 text-sm">Message</button>
+            <button class="btn-outline flex-1 text-sm">Interest</button>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</Layout>

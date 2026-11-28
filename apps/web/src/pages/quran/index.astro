@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+const surahs = [
+  { n: 1, name: 'Al-Fatiha', ar: 'الفاتحة', ayahs: 7, type: 'Makki' },
+  { n: 2, name: 'Al-Baqarah', ar: 'البقرة', ayahs: 286, type: 'Madani' },
+  { n: 3, name: 'Aal-Imran', ar: 'آل عمران', ayahs: 200, type: 'Madani' },
+  { n: 4, name: 'An-Nisa', ar: 'النساء', ayahs: 176, type: 'Madani' },
+  { n: 5, name: 'Al-Ma\'idah', ar: 'المائدة', ayahs: 120, type: 'Madani' },
+  { n: 6, name: 'Al-An\'am', ar: 'الأنعام', ayahs: 165, type: 'Makki' },
+  { n: 7, name: 'Al-A\'raf', ar: 'الأعراف', ayahs: 206, type: 'Makki' },
+  { n: 8, name: 'Al-Anfal', ar: 'الأنفال', ayahs: 75, type: 'Madani' },
+  { n: 9, name: 'At-Tawbah', ar: 'التوبة', ayahs: 129, type: 'Madani' },
+  { n: 10, name: 'Yunus', ar: 'يونس', ayahs: 109, type: 'Makki' },
+];
+---
+<Layout title="Quran">
+  <header class="mb-6"><h1 class="text-3xl font-bold text-primary-900">Quran</h1><p class="text-primary-500">114 Surahs • Arabic + Translation</p></header>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    {surahs.map(s => (
+      <a href={`/quran/${s.n}`} class="card p-4 hover:bg-secondary-50">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-mono text-primary-500">{s.n}</span>
+          <span class="text-xs bg-primary-100 text-primary-700 px-2 py-1 rounded">{s.type}</span>
+        </div>
+        <h3 class="font-semibold text-primary-900 mb-1">{s.name}</h3>
+        <p class="font-arabic text-xl text-primary-700 mb-1">{s.ar}</p>
+        <p class="text-sm text-primary-500">{s.ayahs} Ayahs</p>
+      </a>
+    ))}
+  </div>
+</Layout>

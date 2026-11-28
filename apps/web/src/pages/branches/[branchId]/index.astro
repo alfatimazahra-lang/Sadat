@@ -1,0 +1,25 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import TreeCanvas from '../../../components/TreeCanvas.tsx';
+const { branchId } = Astro.params;
+---
+<Layout title="Branch Tree">
+  <header class="mb-6 flex flex-wrap items-center justify-between gap-4">
+    <div>
+      <h1 class="text-2xl font-bold text-primary-900">Branch {branchId}</h1>
+      <p class="text-primary-500">Interactive Family Tree</p>
+    </div>
+    <div class="flex items-center gap-2">
+      <input type="range" min="1" max="10" value="5" id="gen-slider" class="w-40" />
+      <span class="text-sm text-primary-500" id="gen-label">Gen: 5</span>
+      <button class="btn-ghost text-sm" onclick="treeFit()">Fit</button>
+    </div>
+  </header>
+  <tree-canvas branch-id={branchId} initial-gen={5} client:visible />
+  <script>
+    let treeFit = () => {};
+    document.addEventListener('treeReady', (e: CustomEvent) => { treeFit = e.detail.fit; });
+    const slider = document.getElementById('gen-slider');
+    slider?.addEventListener('input', (e) => { document.getElementById('gen-label').textContent = `Gen: ${e.target.value}`; });
+  </script>
+</Layout>

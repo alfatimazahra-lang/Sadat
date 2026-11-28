@@ -1,0 +1,62 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+const { personId } = Astro.params;
+const mockPerson = {
+  id: personId, code: 'NSP-000001', name: 'Syed Nasiruddin Mir Munshi',
+  nameUr: 'سید نصیر الدین میر منشی', sadatGen: 31, globalGen: 74, branch: 1,
+  status: 'Verified', life: 'Deceased', father: 'Makhdoom Pir Syed Mustafa',
+  mother: 'Syeda Tahira Begum', spouse: 'Syeda Najeeb un Nisa',
+  birthPlace: 'Nanauta, Saharanpur, UP', residence: 'Nanauta, Saharanpur, UP',
+  education: 'Mir Munshi, Ilm-e-Jafar, Tafsir, Tarikh'
+};
+---
+<Layout title={mockPerson.name}>
+  <article class="max-w-4xl mx-auto">
+    <header class="mb-8">
+      <div class="flex flex-wrap items-center gap-4 mb-4">
+        <div class="w-20 h-20 rounded-full bg-primary-100 flex items-center justify-center text-primary-700 text-2xl font-bold">NSM</div>
+        <div>
+          <h1 class="text-3xl font-bold text-primary-900">{mockPerson.name}</h1>
+          <p class="text-primary-500 font-urdu text-xl">{mockPerson.nameUr}</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-4 text-sm text-primary-600">
+        <span class="bg-primary-100 text-primary-800 px-3 py-1 rounded-full">Code: {mockPerson.code}</span>
+        <span class="bg-primary-100 text-primary-800 px-3 py-1 rounded-full">Sadat Gen: {mockPerson.sadatGen}</span>
+        <span class="bg-primary-100 text-primary-800 px-3 py-1 rounded-full">Global Gen: {mockPerson.globalGen}</span>
+        <span class="bg-primary-100 text-primary-800 px-3 py-1 rounded-full">Branch: {mockPerson.branch}</span>
+        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full">✓ {mockPerson.status}</span>
+        <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full">{mockPerson.life}</span>
+      </div>
+    </header>
+
+    <div class="grid lg:grid-cols-4 gap-8">
+      <aside class="lg:col-span-1 space-y-6">
+        <nav class="card p-4 space-y-2">
+          <a href="#" class="block px-3 py-2 rounded-lg bg-primary-50 text-primary-900 font-medium">Details</a>
+          <a href="#" class="block px-3 py-2 rounded-lg hover:bg-primary-50 text-primary-700">Relations</a>
+          <a href="#" class="block px-3 py-2 rounded-lg hover:bg-primary-50 text-primary-700">Sources</a>
+          <a href="#" class="block px-3 py-2 rounded-lg hover:bg-primary-50 text-primary-700">Certificate</a>
+        </nav>
+      </aside>
+      <div class="lg:col-span-3 space-y-6">
+        <section class="card p-6">
+          <h2 class="text-lg font-semibold text-primary-900 mb-4 border-b pb-2">Biographical Details</h2>
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><dt class="text-sm text-primary-500">Father</dt><dd class="font-medium">{mockPerson.father}</dd></div>
+            <div><dt class="text-sm text-primary-500">Mother</dt><dd class="font-medium">{mockPerson.mother}</dd></div>
+            <div><dt class="text-sm text-primary-500">Spouse</dt><dd class="font-medium">{mockPerson.spouse}</dd></div>
+            <div><dt class="text-sm text-primary-500">Birth Place</dt><dd>{mockPerson.birthPlace}</dd></div>
+            <div><dt class="text-sm text-primary-500">Residence</dt><dd>{mockPerson.residence}</dd></div>
+            <div class="sm:col-span-2"><dt class="text-sm text-primary-500">Education</dt><dd>{mockPerson.education}</dd></div>
+          </dl>
+        </section>
+        <div class="flex gap-3">
+          <a href={`/certificate/generate?person=${mockPerson.id}`} class="btn-primary">Generate Certificate</a>
+          <button class="btn-outline">View Relations</button>
+          <button class="btn-outline">View Sources</button>
+        </div>
+      </div>
+    </div>
+  </article>
+</Layout>
