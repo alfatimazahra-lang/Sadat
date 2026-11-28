@@ -1,0 +1,13 @@
+{
+  "surah": 112,
+  "name": "Al-Ikhlas",
+  "nameAr": "الإخلاص",
+  "ayahs": 4,
+  "type": "Makki",
+  "ayahs_data": [
+    {"number": 1, "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ", "translation_en": "Say, He is Allah, [who is] One.", "translation_ur": "کہو کہ اللہ ایک ہے۔"},
+    {"number": 2, "arabic": "اللَّهُ الصَّمَدُ", "translation_en": "Allah, the Eternal Refuge.", "translation_ur": "اللہ بے نیاز ہے۔"},
+    {"number": 3, "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ", "translation_en": "He neither begets nor is born.", "translation_ur": "نہ اس کی اولاد ہے اور نہ وہ کسی کی اولاد ہے۔"},
+    {"number": 4, "arabic": "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ", "translation_en": "Nor is there to Him any equivalent.", "translation_ur": "اور کوئی اس کا ہمسر نہیں ہے۔"}
+  ]
+}

@@ -1,0 +1,9 @@
+---
+import Layout from '../../../../../layouts/Layout.astro';
+import CertificatePreview from '../../../../../components/CertificatePreview.tsx';
+
+const { token } = Astro.params;
+---
+<Layout title="Certificate Preview">
+  <CertificatePreview token={token} client:visible />
+</Layout>

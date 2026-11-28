@@ -1,0 +1,16 @@
+{
+  "surah": 1,
+  "name": "Al-Fatiha",
+  "nameAr": "الفاتحة",
+  "ayahs": 7,
+  "type": "Makki",
+  "ayahs_data": [
+    {"number": 1, "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", "translation_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.", "translation_ur": "اللہ کے نام سے جو بڑا مہربان، نہایت رحم والا ہے۔"},
+    {"number": 2, "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "translation_en": "All praise is due to Allah, Lord of the worlds.", "translation_ur": "तमाम تعریف اللہ کے لئے ہے جو سारे جہانوں کا رب ہے۔"},
+    {"number": 3, "arabic": "الرَّحْمَٰنِ الرَّحِيمِ", "translation_en": "The Entirely Merciful, the Especially Merciful.", "translation_ur": "بڑا مہربان، نہایت رحم والا۔"},
+    {"number": 4, "arabic": "مَالِكِ يَوْمِ الدِّينِ", "translation_en": "Sovereign of the Day of Recompense.", "translation_ur": "يوم دین کا مالک۔"},
+    {"number": 5, "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "translation_en": "It is You we worship and You we ask for help.", "translation_ur": "ہم تیری ہی عبادت کرتے ہیں اور تیری ہی مدد چاہتے ہیں۔"},
+    {"number": 6, "arabic": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "translation_en": "Guide us to the straight path.", "translation_ur": "ہمیں سیدھا راستہ دکھا۔"},
+    {"number": 7, "arabic": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", "translation_en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.", "translation_ur": "ان لوگوں کا راستہ جن پر تو نے انعام کیا، نہ ان کا جن پر غصب ہوا اور نہ ان کا جو گمراہ ہیں۔"}
+  ]
+}

@@ -1,0 +1,9 @@
+---
+import Layout from '../../../../../layouts/Layout.astro';
+import MatrimonyProfile from '../../../../../components/MatrimonyProfile.tsx';
+
+const { profileId } = Astro.params;
+---
+<Layout title="Matrimony Profile">
+  <MatrimonyProfile profileId={profileId} client:visible />
+</Layout>

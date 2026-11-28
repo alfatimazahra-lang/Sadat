@@ -1,0 +1,9 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import SubmissionStatus from '../../../../components/SubmissionStatus.tsx';
+
+const { submissionId } = Astro.params;
+---
+<Layout title="Submission Status">
+  <SubmissionStatus submissionId={submissionId} client:visible />
+</Layout>

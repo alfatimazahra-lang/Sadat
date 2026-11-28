@@ -1,0 +1,9 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import CertificateVerify from '../../../../components/CertificateVerify.tsx';
+
+const { token } = Astro.params;
+---
+<Layout title="Verify Certificate">
+  <CertificateVerify token={token} client:visible />
+</Layout>
